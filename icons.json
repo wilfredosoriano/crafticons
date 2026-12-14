@@ -1,0 +1,811 @@
+{
+ "name": "Craft icons",
+ "version": "cdeb4991",
+ "updated": "2026-12-14",
+ "styles": [
+  "outline",
+  "bold",
+  "duotone",
+  "sketch"
+ ],
+ "sets": {
+  "Core UI": [
+   "home",
+   "search",
+   "menu",
+   "settings",
+   "close",
+   "add",
+   "edit",
+   "trash",
+   "user",
+   "bell",
+   "check",
+   "lock",
+   "refresh",
+   "filter",
+   "back",
+   "chevron-left",
+   "chevron-right",
+   "chevron-up",
+   "chevron-down",
+   "eye",
+   "zoom-in",
+   "zoom-out",
+   "sun",
+   "moon"
+  ],
+  "Files & data": [
+   "file",
+   "folder",
+   "upload",
+   "download",
+   "chart",
+   "calendar",
+   "clock",
+   "copy",
+   "database",
+   "calculator"
+  ],
+  "Social & comms": [
+   "chat",
+   "mail",
+   "send",
+   "share",
+   "heart",
+   "star",
+   "link",
+   "phone",
+   "mobile",
+   "camera"
+  ],
+  "Media & audio": [
+   "play",
+   "pause",
+   "stop",
+   "skip",
+   "mic",
+   "volume",
+   "mute",
+   "headphones",
+   "waveform",
+   "music"
+  ],
+  "Organize": [
+   "pin",
+   "drawer",
+   "library",
+   "templates",
+   "bookmark",
+   "checklist"
+  ]
+ },
+ "count": 60,
+ "usage": {
+  "script": "https://wilfredosoriano.github.io/craft-icons/craft.js",
+  "css": "https://wilfredosoriano.github.io/craft-icons/craft.css",
+  "svgPattern": "https://wilfredosoriano.github.io/craft-icons/svg/{style}/{name}.svg"
+ },
+ "icons": [
+  {
+   "name": "home",
+   "set": "Core UI",
+   "motion": "pop",
+   "sound": "home",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/home.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/home.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/home.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/home.svg"
+   }
+  },
+  {
+   "name": "search",
+   "set": "Core UI",
+   "motion": "scan",
+   "sound": "sonar",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/search.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/search.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/search.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/search.svg"
+   }
+  },
+  {
+   "name": "menu",
+   "set": "Core UI",
+   "motion": "stack",
+   "sound": "menu",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/menu.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/menu.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/menu.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/menu.svg"
+   }
+  },
+  {
+   "name": "settings",
+   "set": "Core UI",
+   "motion": "spin",
+   "sound": "ratchet",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/settings.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/settings.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/settings.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/settings.svg"
+   }
+  },
+  {
+   "name": "close",
+   "set": "Core UI",
+   "motion": "shrink",
+   "sound": "popDown",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/close.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/close.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/close.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/close.svg"
+   }
+  },
+  {
+   "name": "add",
+   "set": "Core UI",
+   "motion": "twist",
+   "sound": "popUp",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/add.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/add.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/add.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/add.svg"
+   }
+  },
+  {
+   "name": "edit",
+   "set": "Core UI",
+   "motion": "scribble",
+   "sound": "scribble",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/edit.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/edit.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/edit.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/edit.svg"
+   }
+  },
+  {
+   "name": "trash",
+   "set": "Core UI",
+   "motion": "shake",
+   "sound": "crumple",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/trash.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/trash.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/trash.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/trash.svg"
+   }
+  },
+  {
+   "name": "user",
+   "set": "Core UI",
+   "motion": "nod",
+   "sound": "hum",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/user.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/user.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/user.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/user.svg"
+   }
+  },
+  {
+   "name": "bell",
+   "set": "Core UI",
+   "motion": "ring",
+   "sound": "bell",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/bell.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/bell.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/bell.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/bell.svg"
+   }
+  },
+  {
+   "name": "check",
+   "set": "Core UI",
+   "motion": "pop",
+   "sound": "success",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/check.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/check.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/check.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/check.svg"
+   }
+  },
+  {
+   "name": "lock",
+   "set": "Core UI",
+   "motion": "clamp",
+   "sound": "clack",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/lock.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/lock.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/lock.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/lock.svg"
+   }
+  },
+  {
+   "name": "refresh",
+   "set": "Core UI",
+   "motion": "spin",
+   "sound": "swirl",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/refresh.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/refresh.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/refresh.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/refresh.svg"
+   }
+  },
+  {
+   "name": "filter",
+   "set": "Core UI",
+   "motion": "drip",
+   "sound": "sweep",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/filter.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/filter.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/filter.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/filter.svg"
+   }
+  },
+  {
+   "name": "file",
+   "set": "Files & data",
+   "motion": "flip",
+   "sound": "rustle",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/file.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/file.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/file.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/file.svg"
+   }
+  },
+  {
+   "name": "folder",
+   "set": "Files & data",
+   "motion": "squash",
+   "sound": "flap",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/folder.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/folder.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/folder.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/folder.svg"
+   }
+  },
+  {
+   "name": "upload",
+   "set": "Files & data",
+   "motion": "rise",
+   "sound": "riseSweep",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/upload.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/upload.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/upload.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/upload.svg"
+   }
+  },
+  {
+   "name": "download",
+   "set": "Files & data",
+   "motion": "drop",
+   "sound": "fallSweep",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/download.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/download.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/download.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/download.svg"
+   }
+  },
+  {
+   "name": "chart",
+   "set": "Files & data",
+   "motion": "grow",
+   "sound": "arpeggio",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/chart.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/chart.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/chart.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/chart.svg"
+   }
+  },
+  {
+   "name": "calendar",
+   "set": "Files & data",
+   "motion": "flip",
+   "sound": "pageFlip",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/calendar.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/calendar.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/calendar.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/calendar.svg"
+   }
+  },
+  {
+   "name": "clock",
+   "set": "Files & data",
+   "motion": "tick",
+   "sound": "tickTock",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/clock.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/clock.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/clock.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/clock.svg"
+   }
+  },
+  {
+   "name": "copy",
+   "set": "Files & data",
+   "motion": "double",
+   "sound": "doublePop",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/copy.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/copy.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/copy.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/copy.svg"
+   }
+  },
+  {
+   "name": "database",
+   "set": "Files & data",
+   "motion": "stack",
+   "sound": "blips",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/database.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/database.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/database.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/database.svg"
+   }
+  },
+  {
+   "name": "chat",
+   "set": "Social & comms",
+   "motion": "wiggle",
+   "sound": "bubble",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/chat.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/chat.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/chat.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/chat.svg"
+   }
+  },
+  {
+   "name": "mail",
+   "set": "Social & comms",
+   "motion": "nod",
+   "sound": "mail",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/mail.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/mail.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/mail.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/mail.svg"
+   }
+  },
+  {
+   "name": "send",
+   "set": "Social & comms",
+   "motion": "fly",
+   "sound": "whooshUp",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/send.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/send.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/send.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/send.svg"
+   }
+  },
+  {
+   "name": "share",
+   "set": "Social & comms",
+   "motion": "burst",
+   "sound": "spread",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/share.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/share.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/share.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/share.svg"
+   }
+  },
+  {
+   "name": "heart",
+   "set": "Social & comms",
+   "motion": "beat",
+   "sound": "heartbeat",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/heart.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/heart.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/heart.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/heart.svg"
+   }
+  },
+  {
+   "name": "star",
+   "set": "Social & comms",
+   "motion": "twinkle",
+   "sound": "sparkle",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/star.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/star.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/star.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/star.svg"
+   }
+  },
+  {
+   "name": "link",
+   "set": "Social & comms",
+   "motion": "clink",
+   "sound": "clink",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/link.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/link.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/link.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/link.svg"
+   }
+  },
+  {
+   "name": "phone",
+   "set": "Social & comms",
+   "motion": "ring",
+   "sound": "phoneRing",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/phone.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/phone.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/phone.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/phone.svg"
+   }
+  },
+  {
+   "name": "camera",
+   "set": "Social & comms",
+   "motion": "flash",
+   "sound": "shutter",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/camera.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/camera.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/camera.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/camera.svg"
+   }
+  },
+  {
+   "name": "play",
+   "set": "Media & audio",
+   "motion": "nudge",
+   "sound": "playTone",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/play.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/play.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/play.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/play.svg"
+   }
+  },
+  {
+   "name": "pause",
+   "set": "Media & audio",
+   "motion": "squash",
+   "sound": "pauseBlips",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/pause.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/pause.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/pause.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/pause.svg"
+   }
+  },
+  {
+   "name": "stop",
+   "set": "Media & audio",
+   "motion": "thud",
+   "sound": "stopThud",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/stop.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/stop.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/stop.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/stop.svg"
+   }
+  },
+  {
+   "name": "skip",
+   "set": "Media & audio",
+   "motion": "nudge",
+   "sound": "skipTicks",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/skip.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/skip.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/skip.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/skip.svg"
+   }
+  },
+  {
+   "name": "mic",
+   "set": "Media & audio",
+   "motion": "pulse",
+   "sound": "micTap",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/mic.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/mic.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/mic.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/mic.svg"
+   }
+  },
+  {
+   "name": "volume",
+   "set": "Media & audio",
+   "motion": "pulse",
+   "sound": "volumeUp",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/volume.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/volume.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/volume.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/volume.svg"
+   }
+  },
+  {
+   "name": "mute",
+   "set": "Media & audio",
+   "motion": "shrink",
+   "sound": "muteDown",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/mute.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/mute.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/mute.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/mute.svg"
+   }
+  },
+  {
+   "name": "headphones",
+   "set": "Media & audio",
+   "motion": "sway",
+   "sound": "stereo",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/headphones.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/headphones.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/headphones.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/headphones.svg"
+   }
+  },
+  {
+   "name": "waveform",
+   "set": "Media & audio",
+   "motion": "pulse",
+   "sound": "warble",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/waveform.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/waveform.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/waveform.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/waveform.svg"
+   }
+  },
+  {
+   "name": "music",
+   "set": "Media & audio",
+   "motion": "sway",
+   "sound": "melody",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/music.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/music.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/music.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/music.svg"
+   }
+  },
+  {
+   "name": "pin",
+   "set": "Organize",
+   "motion": "tap",
+   "sound": "tack",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/pin.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/pin.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/pin.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/pin.svg"
+   }
+  },
+  {
+   "name": "drawer",
+   "set": "Organize",
+   "motion": "slide",
+   "sound": "drawerSlide",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/drawer.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/drawer.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/drawer.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/drawer.svg"
+   }
+  },
+  {
+   "name": "library",
+   "set": "Organize",
+   "motion": "lean",
+   "sound": "bookThump",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/library.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/library.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/library.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/library.svg"
+   }
+  },
+  {
+   "name": "templates",
+   "set": "Organize",
+   "motion": "snap",
+   "sound": "tileSnap",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/templates.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/templates.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/templates.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/templates.svg"
+   }
+  },
+  {
+   "name": "bookmark",
+   "set": "Organize",
+   "motion": "drop",
+   "sound": "tuck",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/bookmark.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/bookmark.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/bookmark.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/bookmark.svg"
+   }
+  },
+  {
+   "name": "back",
+   "set": "Core UI",
+   "motion": "back",
+   "sound": "backTicks",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/back.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/back.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/back.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/back.svg"
+   }
+  },
+  {
+   "name": "chevron-left",
+   "set": "Core UI",
+   "motion": "nudgeL",
+   "sound": "tick",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/chevron-left.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/chevron-left.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/chevron-left.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/chevron-left.svg"
+   }
+  },
+  {
+   "name": "chevron-right",
+   "set": "Core UI",
+   "motion": "nudge",
+   "sound": "tick",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/chevron-right.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/chevron-right.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/chevron-right.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/chevron-right.svg"
+   }
+  },
+  {
+   "name": "chevron-up",
+   "set": "Core UI",
+   "motion": "nudgeU",
+   "sound": "tick",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/chevron-up.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/chevron-up.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/chevron-up.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/chevron-up.svg"
+   }
+  },
+  {
+   "name": "chevron-down",
+   "set": "Core UI",
+   "motion": "nudgeD",
+   "sound": "tick",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/chevron-down.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/chevron-down.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/chevron-down.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/chevron-down.svg"
+   }
+  },
+  {
+   "name": "eye",
+   "set": "Core UI",
+   "motion": "blink",
+   "sound": "peek",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/eye.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/eye.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/eye.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/eye.svg"
+   }
+  },
+  {
+   "name": "zoom-in",
+   "set": "Core UI",
+   "motion": "zoomIn",
+   "sound": "zoomUp",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/zoom-in.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/zoom-in.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/zoom-in.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/zoom-in.svg"
+   }
+  },
+  {
+   "name": "zoom-out",
+   "set": "Core UI",
+   "motion": "zoomOut",
+   "sound": "zoomDown",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/zoom-out.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/zoom-out.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/zoom-out.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/zoom-out.svg"
+   }
+  },
+  {
+   "name": "sun",
+   "set": "Core UI",
+   "motion": "spin",
+   "sound": "sunrise",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/sun.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/sun.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/sun.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/sun.svg"
+   }
+  },
+  {
+   "name": "moon",
+   "set": "Core UI",
+   "motion": "sway",
+   "sound": "night",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/moon.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/moon.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/moon.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/moon.svg"
+   }
+  },
+  {
+   "name": "calculator",
+   "set": "Files & data",
+   "motion": "tap",
+   "sound": "calcBeep",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/calculator.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/calculator.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/calculator.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/calculator.svg"
+   }
+  },
+  {
+   "name": "mobile",
+   "set": "Social & comms",
+   "motion": "buzz",
+   "sound": "vibrate",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/mobile.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/mobile.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/mobile.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/mobile.svg"
+   }
+  },
+  {
+   "name": "checklist",
+   "set": "Organize",
+   "motion": "pop",
+   "sound": "checkoff",
+   "svg": {
+    "outline": "https://wilfredosoriano.github.io/craft-icons/svg/outline/checklist.svg",
+    "bold": "https://wilfredosoriano.github.io/craft-icons/svg/bold/checklist.svg",
+    "duotone": "https://wilfredosoriano.github.io/craft-icons/svg/duotone/checklist.svg",
+    "sketch": "https://wilfredosoriano.github.io/craft-icons/svg/sketch/checklist.svg"
+   }
+  }
+ ]
+}

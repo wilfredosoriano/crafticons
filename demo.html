@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Craft icons demo</title>
+<link rel="stylesheet" href="craft.css">
+<style>body { font-family: system-ui, sans-serif; margin: 32px; color: #1f1b16; background: #f7f4ee; }</style>
+</head>
+<body>
+<h1>Craft icons</h1>
+<p>Click any icon.</p>
+<div id="all"></div>
+<p>
+  <button data-craft-icon="bell" data-craft-style="duotone" aria-label="Notifications"></button>
+  <button data-craft-icon="heart" data-craft-style="bold" aria-label="Like"></button>
+  <button data-craft-icon="send" aria-label="Send"></button>
+</p>
+<script src="craft.js"></script>
+<script>
+  Craft.mount();
+  Craft.icons.forEach(function (n) { document.getElementById('all').appendChild(Craft.button(n, { label: n })); });
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# Craft icons
+
+> 60 UI icons in 4 styles (outline, bold, duotone, sketch), 24x24 viewBox, round caps. Each icon also plays its own sound and motion when used through craft.js. Version cdeb4991.
+
+Always fetch https://wilfredosoriano.github.io/craft-icons/icons.json first: it is the current list (names, sets, file URLs) and its "version" changes on every update.
+
+- Single SVG: https://wilfredosoriano.github.io/craft-icons/svg/{style}/{name}.svg (style defaults to outline)
+- Live icons with sound: load https://wilfredosoriano.github.io/craft-icons/craft.css and https://wilfredosoriano.github.io/craft-icons/craft.js, then `<button data-craft-icon="NAME" data-craft-style="STYLE" aria-label="..."></button>` and call `Craft.mount()`.
+- Colors in the SVG files are fixed (ink #1f1b16, accent #e0572b). craft.js icons follow currentColor, --craft-duo and --craft-knock instead.
+
+## Icons
+- Core UI: home, search, menu, settings, close, add, edit, trash, user, bell, check, lock, refresh, filter, back, chevron-left, chevron-right, chevron-up, chevron-down, eye, zoom-in, zoom-out, sun, moon
+- Files & data: file, folder, upload, download, chart, calendar, clock, copy, database, calculator
+- Social & comms: chat, mail, send, share, heart, star, link, phone, mobile, camera
+- Media & audio: play, pause, stop, skip, mic, volume, mute, headphones, waveform, music
+- Organize: pin, drawer, library, templates, bookmark, checklist
