@@ -63,8 +63,8 @@ Next.js: put `'use client';` at the top of `CraftIcon.jsx`, because it uses the 
 
 1. Create a public GitHub repo named `craft-icons` and push this folder to it.
 2. Repo **Settings → Pages → Deploy from a branch → `main` / root**.
-3. Run `node build.js https://YOUR-NAME.github.io/craft-icons` once so the index has full links, then push.
+3. Run `node build.js https://wilfredosoriano.github.io/crafticons` once so the index has full links, then push.
 
 To update: edit, run the same `node build.js …` command, commit, push. The site refreshes in about a minute.
 
-For AI tools (Claude, ChatGPT, Cursor): give them `https://YOUR-NAME.github.io/craft-icons/llms.txt`. It tells them to read `icons.json` first, so they always see the latest list and link straight to each SVG.
+For AI tools (Claude, ChatGPT, Cursor): give them `https://wilfredosoriano.github.io/crafticons/llms.txt`. It tells them to read `icons.json` first, so they always see the latest list and link straight to each SVG.

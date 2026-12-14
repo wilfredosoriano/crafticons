@@ -2,10 +2,10 @@
 
 > 60 UI icons in 4 styles (outline, bold, duotone, sketch), 24x24 viewBox, round caps. Each icon also plays its own sound and motion when used through craft.js. Version cdeb4991.
 
-Always fetch https://wilfredosoriano.github.io/craft-icons/icons.json first: it is the current list (names, sets, file URLs) and its "version" changes on every update.
+Always fetch https://wilfredosoriano.github.io/crafticons/icons.json first: it is the current list (names, sets, file URLs) and its "version" changes on every update.
 
-- Single SVG: https://wilfredosoriano.github.io/craft-icons/svg/{style}/{name}.svg (style defaults to outline)
-- Live icons with sound: load https://wilfredosoriano.github.io/craft-icons/craft.css and https://wilfredosoriano.github.io/craft-icons/craft.js, then `<button data-craft-icon="NAME" data-craft-style="STYLE" aria-label="..."></button>` and call `Craft.mount()`.
+- Single SVG: https://wilfredosoriano.github.io/crafticons/svg/{style}/{name}.svg (style defaults to outline)
+- Live icons with sound: load https://wilfredosoriano.github.io/crafticons/craft.css and https://wilfredosoriano.github.io/crafticons/craft.js, then `<button data-craft-icon="NAME" data-craft-style="STYLE" aria-label="..."></button>` and call `Craft.mount()`.
 - Colors in the SVG files are fixed (ink #1f1b16, accent #e0572b). craft.js icons follow currentColor, --craft-duo and --craft-knock instead.
 
 ## Icons
